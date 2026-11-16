@@ -1,0 +1,345 @@
+
+/* ==========================================
+   IT HelpDesk System - User Dashboard
+   Professional Enterprise Dashboard UI
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 35px 6%;
+
+    background: linear-gradient(
+        135deg,
+        #78a9df,
+        #8d7bc9,
+        #a47acb
+    );
+
+    color: #334155;
+}
+
+/* Welcome Heading */
+h2 {
+    background: #ffffff;
+    padding: 22px 28px;
+    border-radius: 12px;
+
+    color: #263b68;
+    font-size: 23px;
+    font-weight: 700;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    margin-bottom: 20px;
+}
+
+/* Logout Link */
+body > a {
+    display: inline-block;
+
+    background: #dc3545;
+    color: white;
+
+    padding: 10px 23px;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+body > a:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(220,53,69,0.25);
+}
+
+/* Horizontal Lines */
+hr {
+    border: none;
+    height: 1px;
+    background: rgba(255,255,255,0.45);
+    margin: 30px 0;
+}
+
+/* Section Headings */
+h3 {
+    background: #ffffff;
+
+    padding: 17px 22px;
+
+    border-left: 5px solid #9560bb;
+    border-radius: 8px;
+
+    color: #263b68;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+/* Ticket Form */
+form {
+    max-width: 650px;
+
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* Labels */
+form label {
+    display: block;
+
+    color: #334155;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+/* Text Input */
+form input[type="text"] {
+    width: 100%;
+    height: 45px;
+
+    padding: 10px 13px;
+
+    border: 1px solid #d5dce8;
+    border-radius: 7px;
+
+    background: #f8fafc;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Textarea */
+form textarea {
+    width: 100%;
+
+    padding: 12px 13px;
+
+    border: 1px solid #d5dce8;
+    border-radius: 7px;
+
+    background: #f8fafc;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+
+    resize: vertical;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* Placeholder */
+form input::placeholder,
+form textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* Focus Effects */
+form input:focus,
+form textarea:focus {
+    border-color: #8d7bc9;
+
+    background: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(141,123,201,0.13);
+}
+
+/* Submit Button */
+form button {
+    width: 100%;
+    height: 47px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: linear-gradient(
+        90deg,
+        #9560bb,
+        #7566c5
+    );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button Hover */
+form button:hover {
+    background: linear-gradient(
+        90deg,
+        #8050a8,
+        #6252b3
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(117,102,197,0.3);
+}
+
+/* Tickets Table */
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: #ffffff;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+
+    font-size: 13px;
+}
+
+/* Table Header */
+table th {
+    background: linear-gradient(
+        90deg,
+        #6554a5,
+        #7566c5
+    );
+
+    color: #ffffff;
+
+    padding: 16px 13px;
+
+    text-align: left;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Table Data */
+table td {
+    padding: 15px 13px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #475569;
+
+    line-height: 1.7;
+}
+
+/* Alternate Row */
+table tr:nth-child(even) {
+    background: #f5f6fc;
+}
+
+/* Table Hover */
+table tr:hover {
+    background: #eeeafa;
+}
+
+/* Last Row */
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Ticket Status */
+table strong {
+    display: inline-block;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    background: #fff3cd;
+    color: #946200;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    body {
+        padding: 22px 15px;
+    }
+
+    h2 {
+        font-size: 19px;
+        padding: 18px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    form {
+        padding: 22px 18px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    table th,
+    table td {
+        padding: 12px;
+    }
+}
+
+/* Small Mobile Screen */
+@media (max-width: 480px) {
+
+    body {
+        padding: 18px 12px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    h3 {
+        font-size: 15px;
+    }
+
+    form input[type="text"] {
+        height: 42px;
+    }
+
+    form button {
+        height: 44px;
+    }
+}

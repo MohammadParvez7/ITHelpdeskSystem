@@ -1,0 +1,299 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #78a9df,
+        #8d7bc9,
+        #a47acb
+    );
+    color: #334155;
+}
+
+/* Navbar */
+.dashboard-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Brand */
+.nav-brand {
+    font-size: 21px;
+    font-weight: 800;
+    color: #263b68;
+}
+
+/* Technician Label */
+.nav-brand span {
+    font-size: 12px !important;
+    background: #eeeafa !important;
+    color: #7566c5 !important;
+    padding: 4px 10px !important;
+    border-radius: 5px !important;
+}
+
+/* User Info */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* User Badge */
+.user-badge {
+    background: #f1edfa;
+    color: #6554a5;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Logout Button */
+.btn-logout {
+    display: inline-block;
+    background: #dc3545;
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(220,53,69,0.25);
+}
+
+/* Main Container */
+.main-container {
+    padding: 35px 6%;
+    width: 100%;
+}
+
+/* Card */
+.card {
+    width: 100%;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* Card Heading */
+.card h2 {
+    background: #ffffff;
+    color: #263b68;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 0 0 18px;
+    margin-bottom: 22px;
+    border-bottom: 3px solid #9560bb;
+}
+
+/* Responsive Table Wrapper */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 9px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+/* Table Header */
+table th {
+    background: linear-gradient(
+        90deg,
+        #6554a5,
+        #7566c5
+    );
+    color: #ffffff;
+    padding: 16px 13px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Table Data */
+table td {
+    padding: 15px 13px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* Alternate Row */
+table tr:nth-child(even) {
+    background: #f5f6fc;
+}
+
+/* Table Hover */
+table tr:hover {
+    background: #eeeafa;
+}
+
+/* Last Row */
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Status Badges */
+.badge-open,
+.badge-resolved {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* Open Status */
+.badge-open {
+    background: #fff3cd;
+    color: #946200;
+}
+
+/* Resolved Status */
+.badge-resolved {
+    background: #d1fae5;
+    color: #047857;
+}
+
+/* Action Form */
+table form {
+    margin: 0 !important;
+}
+
+/* Resolve Button */
+.btn-action {
+    border: none;
+    padding: 9px 16px;
+    border-radius: 7px;
+    background: linear-gradient(
+        90deg,
+        #9560bb,
+        #7566c5
+    );
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.btn-action:hover {
+    background: linear-gradient(
+        90deg,
+        #8050a8,
+        #6252b3
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(117,102,197,0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .dashboard-nav {
+        padding: 18px 5%;
+    }
+
+    .nav-brand {
+        font-size: 18px;
+    }
+
+    .user-info {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-container {
+        padding: 25px 15px;
+    }
+
+    .card {
+        padding: 22px 18px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    table th,
+    table td {
+        padding: 12px;
+    }
+}
+
+/* Small Mobile Screen */
+@media (max-width: 480px) {
+
+    .dashboard-nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .user-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .nav-brand {
+        font-size: 17px;
+    }
+
+    .user-badge {
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .btn-logout {
+        padding: 9px 15px;
+    }
+
+    .main-container {
+        padding: 18px 12px;
+    }
+
+    .card {
+        padding: 18px 13px;
+    }
+
+    .card h2 {
+        font-size: 17px;
+    }
+
+    table {
+        min-width: 750px;
+    }
+}
